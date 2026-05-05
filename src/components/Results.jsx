@@ -1,3 +1,5 @@
+import { WHATSAPP_URL } from '../lib/links'
+
 const results = [
   {
     title: 'Перестаёшь жить от еды к еде',
@@ -56,7 +58,9 @@ export default function Results() {
           Ты выстраиваешь систему, а не живёшь на мотивации, запретах и постоянных попытках начать заново.
         </p>
         <a
-          href="#cta"
+          href={WHATSAPP_URL}
+          target="_blank"
+          rel="noreferrer"
           className="inline-flex h-11 items-center justify-center rounded-full bg-[#5f6f52] px-6 text-sm font-semibold text-white transition hover:bg-[#4e5d45]"
         >
           Получить стратегию

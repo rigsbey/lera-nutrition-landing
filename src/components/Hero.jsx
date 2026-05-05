@@ -1,3 +1,5 @@
+import { TELEGRAM_URL } from '../lib/links'
+
 export default function Hero() {
   return (
     <section id="hero" className="fade-in-up grid gap-10 border-b border-[#5f6f52]/10 pb-24 pt-8 md:grid-cols-[1.1fr_0.9fr] md:items-center">
@@ -13,10 +15,10 @@ export default function Hero() {
           Я помогаю выстроить питание и образ жизни так, чтобы ушли усталость, тяга к сладкому и постоянные срывы — без жёстких диет и запретов.
         </p>
         <div className="mt-10 flex flex-wrap gap-3">
-          <a href="#cta" className="rounded-full bg-[#5f6f52] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#4e5d45]">
+          <a href={TELEGRAM_URL} target="_blank" rel="noreferrer" className="rounded-full bg-[#5f6f52] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#4e5d45]">
             Получить свою стратегию
           </a>
-          <a href="#contacts" className="rounded-full border border-[#5f6f52]/15 bg-white/75 px-6 py-3 text-sm font-semibold text-slate-700 transition hover:bg-[#f2f5ef]">
+          <a href={TELEGRAM_URL} target="_blank" rel="noreferrer" className="rounded-full border border-[#5f6f52]/15 bg-white/75 px-6 py-3 text-sm font-semibold text-slate-700 transition hover:bg-[#f2f5ef]">
             Записаться на консультацию
           </a>
         </div>
@@ -39,7 +41,7 @@ export default function Hero() {
         <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-[#5f6f52]/10 bg-[linear-gradient(180deg,#edf3e8_0%,#fafcf8_100%)] p-3 shadow-[0_24px_70px_rgba(74,88,66,0.08)]">
           <img
             src="/lera-photo-web.jpg"
-            alt="Лера, нутрициолог"
+            alt="Нутрициолог"
             className="h-full w-full rounded-[1.4rem] border border-white/80 object-cover object-center"
           />
         </div>
