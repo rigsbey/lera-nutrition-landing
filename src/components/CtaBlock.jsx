@@ -1,3 +1,5 @@
+import { TELEGRAM_URL, WHATSAPP_URL } from '../lib/links'
+
 export default function CtaBlock() {
   return (
     <section id="cta" className="py-20">
@@ -7,10 +9,10 @@ export default function CtaBlock() {
           Тебе нужна система, которая работает под тебя.
         </p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          <a href="#contacts" className="inline-block rounded-full bg-[#5f6f52] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#4e5d45]">
+          <a href={TELEGRAM_URL} target="_blank" rel="noreferrer" className="inline-block rounded-full bg-[#5f6f52] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#4e5d45]">
             Записаться на консультацию
           </a>
-          <a href="#contacts" className="inline-block rounded-full border border-[#5f6f52]/15 bg-white/80 px-7 py-3 text-sm font-semibold text-slate-700 transition hover:bg-[#f2f5ef]">
+          <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="inline-block rounded-full border border-[#5f6f52]/15 bg-white/80 px-7 py-3 text-sm font-semibold text-slate-700 transition hover:bg-[#f2f5ef]">
             Получить свою стратегию
           </a>
         </div>

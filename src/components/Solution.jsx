@@ -34,16 +34,16 @@ export default function Solution() {
               </div>
             </div>
           </div>
-          <div className="relative z-10 mt-8 grid gap-3 md:grid-cols-3">
-            <div className="rounded-[1.4rem] border border-white/80 bg-white/82 p-5">
+          <div className="relative z-10 mt-8 grid gap-3 md:grid-cols-3 md:[grid-auto-rows:1fr]">
+            <div className="flex h-full flex-col rounded-[1.4rem] border border-white/80 bg-white/82 p-5">
               <p className="text-xs font-medium text-[#5f6f52]">01</p>
               <p className="mt-2 text-base font-semibold text-slate-900">Питание без жёстких ограничений</p>
             </div>
-            <div className="rounded-[1.4rem] border border-white/80 bg-white/82 p-5 md:translate-y-4">
+            <div className="flex h-full flex-col rounded-[1.4rem] border border-white/80 bg-white/82 p-5">
               <p className="text-xs font-medium text-[#5f6f52]">02</p>
               <p className="mt-2 text-base font-semibold text-slate-900">Добавки, если нужны</p>
             </div>
-            <div className="rounded-[1.4rem] border border-white/80 bg-white/82 p-5">
+            <div className="flex h-full flex-col rounded-[1.4rem] border border-white/80 bg-white/82 p-5">
               <p className="text-xs font-medium text-[#5f6f52]">03</p>
               <p className="mt-2 text-base font-semibold text-slate-900">Режим и привычки</p>
             </div>
