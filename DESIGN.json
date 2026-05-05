@@ -1,0 +1,38 @@
+{
+  "overview": {
+    "creativeNorthStar": "The Clinical Calm",
+    "summary": "A premium medical-adjacent personal brand system with airy composition, restrained contrast, cool blue-green accents, and real-person photography."
+  },
+  "colors": {
+    "primaryAccent": "Deep Teal Ink",
+    "accentSupport": "Soft Aqua Mist",
+    "background": "Porcelain Blue-White",
+    "surface": "Clean White",
+    "text": "Slate Ocean"
+  },
+  "typography": {
+    "display": "Fraunces",
+    "body": "Manrope"
+  },
+  "elevation": {
+    "style": "Flat by default with light shadow only on featured media and testimonial surfaces."
+  },
+  "components": {
+    "header": "Blurred white header with thin teal divider and compact CTA",
+    "hero": "Split layout with portrait, large headline, two CTAs, and proof tiles",
+    "cards": "Rounded, bordered, low-shadow, teal-tinted",
+    "cta": "Soft aqua gradient rounded panel with dominant action"
+  },
+  "dosAndDonts": {
+    "dos": [
+      "Use one coherent cool-toned palette",
+      "Keep layouts open and readable",
+      "Use real photography prominently"
+    ],
+    "donts": [
+      "Do not revert to beige, rose, or red-led palettes",
+      "Do not stack decorative cards",
+      "Do not use loud gradients or glassmorphism"
+    ]
+  }
+}
